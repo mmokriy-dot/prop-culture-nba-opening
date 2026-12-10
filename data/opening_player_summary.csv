@@ -1,7 +1,7 @@
 team,player,first_shots,team_games,first_shot_pct
 MIA,Bam Adebayo,7,22,31.8
 NY,Jalen Brunson,7,23,30.4
-SA,Devin Vassell,7,24,29.2
+SA,Devin Vassell,7,25,28.0
 TOR,Scottie Barnes,7,22,31.8
 LAL,Luka Doncic,6,23,26.1
 MIA,Klay Thompson,5,22,22.7
@@ -12,32 +12,32 @@ CLE,Jarrett Allen,4,23,17.4
 BKN,Day'Ron Sharpe,4,22,18.2
 PHI,LeBron James,4,24,16.7
 NY,Karl-Anthony Towns,4,23,17.4
-PHX,Jalen Green,4,22,18.2
+SA,Stephon Castle,4,25,16.0
 LAC,Darius Garland,4,22,18.2
 HOU,Jabari Smith Jr.,4,23,17.4
 MIN,Jonathan Kuminga,4,24,16.7
+PHX,Jalen Green,4,22,18.2
 UTAH,Ace Bailey,4,24,16.7
-IND,Pascal Siakam,3,23,13.0
-MEM,Zach Edey,3,24,12.5
+MEM,Zach Edey,3,25,12.0
 HOU,Fred VanVleet,3,23,13.0
-SA,De'Aaron Fox,3,24,12.5
+GS,Draymond Green,3,22,13.6
 POR,Toumani Camara,3,23,13.0
-SA,Stephon Castle,3,24,12.5
-SA,Victor Wembanyama,3,24,12.5
+SA,De'Aaron Fox,3,25,12.0
+SA,Victor Wembanyama,3,25,12.0
 POR,Donovan Clingan,3,23,13.0
 ORL,Desmond Bane,3,21,14.3
 ORL,Wendell Carter Jr.,3,21,14.3
 PHX,Dillon Brooks,3,22,13.6
-GS,Draymond Green,3,22,13.6
+IND,Pascal Siakam,3,23,13.0
 LAC,Brook Lopez,3,22,13.6
 GS,Brandin Podziemski,3,22,13.6
 IND,Ivica Zubac,3,23,13.0
-MEM,Cedric Coward,3,24,12.5
+MEM,Cedric Coward,3,25,12.0
 MIN,Jaden McDaniels,3,24,12.5
-ATL,Kingston Flemings,3,22,13.6
-ATL,Jalen Johnson,3,22,13.6
+ATL,Kingston Flemings,3,23,13.0
+ATL,Jalen Johnson,3,23,13.0
 CHA,Coby White,3,21,14.3
-BOS,Paul George,3,23,13.0
+BOS,Paul George,3,24,12.5
 DAL,Cooper Flagg,3,22,13.6
 CLE,Peyton Watson,3,23,13.0
 WSH,Trae Young,3,23,13.0
@@ -46,8 +46,8 @@ TOR,Ja'Kobe Walter,3,22,13.6
 WSH,Kyshawn George,3,23,13.0
 TOR,RJ Barrett,2,22,9.1
 BKN,Julius Randle,2,22,9.1
-CHA,Grayson Allen,2,21,9.5
-BOS,Jayson Tatum,2,23,8.7
+BOS,Jayson Tatum,2,24,8.3
+BKN,Michael Porter Jr.,2,22,9.1
 WSH,AJ Dybantsa,2,23,8.7
 SAC,De'Andre Hunter,2,22,9.1
 PHI,VJ Edgecombe,2,24,8.3
@@ -66,43 +66,43 @@ LAC,Kobe Sanders,2,22,9.1
 MIL,Brayden Burries,2,24,8.3
 MIN,Rudy Gobert,2,24,8.3
 LAL,Matisse Thybulle,2,23,8.7
-MEM,Jaylen Wells,2,24,8.3
-MIA,Andrew Wiggins,2,22,9.1
-CHA,Brandon Miller,2,21,9.5
+MEM,Jaylen Wells,2,25,8.0
 CHI,Josh Giddey,2,22,9.1
+CHA,Brandon Miller,2,21,9.5
+CHA,Grayson Allen,2,21,9.5
 CHI,Jalen Smith,2,22,9.1
 CLE,Donovan Mitchell,2,23,8.7
 DAL,Zaccharie Risacher,2,22,9.1
 DEN,Cameron Johnson,2,21,9.5
 DAL,P.J. Washington,2,22,9.1
 CLE,Evan Mobley,2,23,8.7
-BKN,Michael Porter Jr.,2,22,9.1
+ATL,Onyeka Okongwu,2,23,8.7
 HOU,Kevin Durant,2,23,8.7
 DET,Ausar Thompson,2,22,9.1
 DET,Isaiah Joe,2,22,9.1
 DET,John Collins,2,22,9.1
 HOU,Amen Thompson,2,23,8.7
 IND,Aaron Nesmith,2,23,8.7
-MIN,LaMelo Ball,2,24,8.3
+MIA,Andrew Wiggins,2,22,9.1
 LAL,Walker Kessler,2,23,8.7
-DEN,Christian Braun,1,21,4.8
+MIN,LaMelo Ball,2,24,8.3
 DAL,Max Christie,1,22,4.5
-DEN,Aaron Gordon,1,21,4.8
+DEN,Christian Braun,1,21,4.8
 CLE,Meleek Thomas,1,23,4.3
 CLE,James Harden,1,23,4.3
 CLE,Sam Merrill,1,23,4.3
-DAL,Kyrie Irving,1,22,4.5
-BOS,Payton Pritchard,1,23,4.3
-ATL,Onyeka Okongwu,1,22,4.5
-ATL,Aaron Wiggins,1,22,4.5
-ATL,Nickeil Alexander-Walker,1,22,4.5
-BKN,Keon Ellis,1,22,4.5
+DEN,Aaron Gordon,1,21,4.8
+BOS,Payton Pritchard,1,24,4.2
 BKN,Mikel Brown Jr.,1,22,4.5
+ATL,Nickeil Alexander-Walker,1,23,4.3
+ATL,Aaron Wiggins,1,23,4.3
+BKN,Keon Ellis,1,22,4.5
+BOS,Derrick White,1,24,4.2
 BKN,Nolan Traore,1,22,4.5
-BOS,Derrick White,1,23,4.3
+DAL,Kyrie Irving,1,22,4.5
 CHA,Grant Williams,1,21,4.8
 CHA,Dennis Schroder,1,21,4.8
-BOS,Jordan Walsh,1,23,4.3
+BOS,Jordan Walsh,1,24,4.2
 CHA,Moussa Diabate,1,21,4.8
 CHI,Isaac Okoro,1,22,4.5
 CHI,Buddy Hield,1,22,4.5
@@ -121,8 +121,8 @@ MIA,Giannis Antetokounmpo,1,22,4.5
 LAL,Ziaire Williams,1,23,4.3
 LAC,Rui Hachimura,1,22,4.5
 LAL,Quentin Grimes,1,23,4.3
-MEM,Cameron Boozer,1,24,4.2
-MEM,Ty Jerome,1,24,4.2
+MEM,Cameron Boozer,1,25,4.0
+MEM,Ty Jerome,1,25,4.0
 DET,Cade Cunningham,1,22,4.5
 HOU,Alperen Sengun,1,23,4.3
 GS,Yaxel Lendeborg,1,22,4.5
@@ -159,7 +159,7 @@ ORL,Alex Morales,1,21,4.8
 NO,Trey Murphy III,1,24,4.2
 NO,Zion Williamson,1,24,4.2
 PHI,Dominick Barlow,1,24,4.2
-SA,Dylan Harper,1,24,4.2
+SA,Dylan Harper,1,25,4.0
 POR,Damian Lillard,1,23,4.3
 SAC,Darius Acuff Jr.,1,22,4.5
 PHX,Oso Ighodaro,1,22,4.5
