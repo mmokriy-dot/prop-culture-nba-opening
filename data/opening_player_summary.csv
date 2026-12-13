@@ -1,8 +1,8 @@
 team,player,first_shots,team_games,first_shot_pct
+SA,Devin Vassell,8,26,30.8
 MIA,Bam Adebayo,8,23,34.8
 TOR,Scottie Barnes,7,23,30.4
 NY,Jalen Brunson,7,24,29.2
-SA,Devin Vassell,7,25,28.0
 LAL,Luka Doncic,6,24,25.0
 DEN,Jamal Murray,5,22,22.7
 MIA,Klay Thompson,5,23,21.7
@@ -13,7 +13,7 @@ CLE,Jarrett Allen,4,24,16.7
 PHX,Dillon Brooks,4,23,17.4
 NY,Karl-Anthony Towns,4,24,16.7
 BKN,Day'Ron Sharpe,4,23,17.4
-SA,Stephon Castle,4,25,16.0
+SA,Stephon Castle,4,26,15.4
 LAC,Darius Garland,4,23,17.4
 HOU,Jabari Smith Jr.,4,24,16.7
 MIN,Jonathan Kuminga,4,25,16.0
@@ -24,7 +24,7 @@ LAC,Brook Lopez,3,23,13.0
 GS,Brandin Podziemski,3,23,13.0
 MIN,Jaden McDaniels,3,25,12.0
 POR,Deni Avdija,3,24,12.5
-SA,De'Aaron Fox,3,25,12.0
+SA,De'Aaron Fox,3,26,11.5
 ORL,Wendell Carter Jr.,3,22,13.6
 MEM,Zach Edey,3,25,12.0
 MEM,Cedric Coward,3,25,12.0
@@ -34,7 +34,7 @@ IND,Ivica Zubac,3,24,12.5
 GS,Draymond Green,3,23,13.0
 HOU,Kevin Durant,3,24,12.5
 MIN,Rudy Gobert,3,25,12.0
-BOS,Paul George,3,24,12.5
+BOS,Paul George,3,25,12.0
 ATL,Kingston Flemings,3,23,13.0
 ATL,Jalen Johnson,3,23,13.0
 CHA,Coby White,3,22,13.6
@@ -49,10 +49,10 @@ WSH,Kyshawn George,3,24,12.5
 TOR,Ja'Kobe Walter,3,23,13.0
 WSH,Anthony Davis,3,24,12.5
 POR,Donovan Clingan,3,24,12.5
-SA,Victor Wembanyama,3,25,12.0
+SA,Victor Wembanyama,3,26,11.5
 SAC,De'Andre Hunter,2,23,8.7
 WSH,AJ Dybantsa,2,24,8.3
-BOS,Jayson Tatum,2,24,8.3
+BOS,Jayson Tatum,2,25,8.0
 TOR,RJ Barrett,2,23,8.7
 SAC,Zach LaVine,2,23,8.7
 SAC,Precious Achiuwa,2,23,8.7
@@ -97,14 +97,14 @@ BKN,Mikel Brown Jr.,1,23,4.3
 ATL,Aaron Wiggins,1,23,4.3
 ATL,Nickeil Alexander-Walker,1,23,4.3
 BKN,Keon Ellis,1,23,4.3
-BOS,Derrick White,1,24,4.2
+BOS,Derrick White,1,25,4.0
 BKN,Nolan Traore,1,23,4.3
-BOS,Jordan Walsh,1,24,4.2
+BOS,Jordan Walsh,1,25,4.0
 DAL,Max Christie,1,23,4.3
 CHA,Moussa Diabate,1,22,4.5
 CHA,Grant Williams,1,22,4.5
 CHA,Dennis Schroder,1,22,4.5
-BOS,Payton Pritchard,1,24,4.2
+BOS,Payton Pritchard,1,25,4.0
 CHI,Isaac Okoro,1,23,4.3
 CHI,Buddy Hield,1,23,4.3
 CHA,Naz Reid,1,22,4.5
@@ -160,7 +160,7 @@ ORL,Alex Morales,1,22,4.5
 NO,Yves Missi,1,25,4.0
 PHI,Jaylen Brown,1,25,4.0
 PHI,Dean Wade,1,25,4.0
-SA,Dylan Harper,1,25,4.0
+SA,Dylan Harper,1,26,3.8
 POR,Damian Lillard,1,24,4.2
 SAC,Darius Acuff Jr.,1,23,4.3
 PHX,Oso Ighodaro,1,23,4.3
